@@ -206,21 +206,34 @@ Potential enhancements to the application include:
 
 ---
 
-## Author
+## About me
 
-**Rammal Ahmed**
+# **Rammal Ahmed**
 
-AI & Data Science Enthusiast | Microsoft Dynamics 365 CRM Developer | UI/UX Designer | Graphic Designer & Illustrator | Power Platform
+**AI & Data Science Enthusiast** | **Microsoft Dynamics 365 CRM Developer** | **Power Platform** | **UI/UX Designer** | **Graphic Designer & Illustrator**
 
-[LinkedIn] www.linkedin.com/in/rammal-ahmed-58184b325
-[GitHub] https://github.com/Rammal-Ahmed
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rammal-ahmed-58184b325)
+[![GitHub](https://img.shields.io/badge/GitHub-Rammal--Ahmed-181717?style=flat&logo=github)](https://github.com/Rammal-Ahmed)
 
----
+<div align="center">
+
+If you found this useful, consider giving it a star ⭐
+
+**I truly value your feedback and welcome any suggestions for improvement**
+
+**Always open to fresh perspectives, constructive feedback, and new ideas**
+
 
 ## License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details
+
+---
+
+*Developed as part of my Python programming practice*
 
 ---
 
 **Project Status:** Completed
+
+</div>
